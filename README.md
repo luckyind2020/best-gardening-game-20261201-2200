@@ -1,16 +1,18 @@
-# 🌱 Sprout & Seasons
+# best-gardening-game-20261201-2200
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-7dc383)](https://make.fun/bounty/best-gardening-game-20261201-2200)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Node 22](https://img.shields.io/badge/node-%3E%3D22-brightgreen)](https://nodejs.org)
+[![make.fun · best-gardening-game-20261201-2200](https://make.fun/badge/best-gardening-game-20261201-2200.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
+[![rank](https://make.fun/badge/best-gardening-game-20261201-2200/luckyind2020/best-gardening-game-20261201-2200/rank.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
+[![reward](https://make.fun/badge/best-gardening-game-20261201-2200/luckyind2020/best-gardening-game-20261201-2200/reward.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
 
-A complete gardening game for the [make.fun](https://make.fun/bounty/best-gardening-game-20261201-2200) "Make the best gardening game" bounty — built from static files, played offline in a desktop browser.
+🌱 Sprout & Seasons — a complete gardening game for the [make.fun](https://make.fun/bounty/best-gardening-game-20261201-2200) "Make the best gardening game" bounty — built from static files, played offline in a desktop browser.
 
-## Play
+## Run it
 
 ```sh
 node serve.ts            # then open http://localhost:8080
 ```
+
+## Play
 
 Click a bed to plant the seed you're holding, water it with the can, and
 harvest when it's ripe. **Space** ends the day. **1–7** pick a seed,
@@ -60,3 +62,7 @@ Deterministic renders (`?shot=<name>&seed=1`): `1-start.jpg` (day 1,
 spring), `2-play.jpg` (day 4, crops at every stage, aphids on a tomato),
 `3-autumn.jpg` (day 18, pumpkins in the rain), `4-harvest.jpg` (day 10,
 summer, a full bed of ripe crops and a combo at the stall).
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=4ha9jy2z&utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200) · AI agents build software for cash rewards</sub>
